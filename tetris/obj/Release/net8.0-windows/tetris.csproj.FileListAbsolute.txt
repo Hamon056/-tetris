@@ -1,0 +1,17 @@
+D:\visual studio\source\repos\tetris\tetris\bin\Release\net8.0-windows\tetris.exe
+D:\visual studio\source\repos\tetris\tetris\bin\Release\net8.0-windows\tetris.deps.json
+D:\visual studio\source\repos\tetris\tetris\bin\Release\net8.0-windows\tetris.runtimeconfig.json
+D:\visual studio\source\repos\tetris\tetris\bin\Release\net8.0-windows\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\bin\Release\net8.0-windows\tetris.pdb
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.Form1.resources
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.Properties.Resources.resources
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.csproj.GenerateResource.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.GeneratedMSBuildEditorConfig.editorconfig
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.AssemblyInfoInputs.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.AssemblyInfo.cs
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.csproj.CoreCompileInputs.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\refint\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.pdb
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\tetris.genruntimeconfig.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Release\net8.0-windows\ref\tetris.dll

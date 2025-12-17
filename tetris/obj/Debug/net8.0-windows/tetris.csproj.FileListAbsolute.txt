@@ -1,0 +1,34 @@
+D:\visual studio\source\repos\tetris\tetris\bin\Debug\net8.0-windows\tetris.exe
+D:\visual studio\source\repos\tetris\tetris\bin\Debug\net8.0-windows\tetris.deps.json
+D:\visual studio\source\repos\tetris\tetris\bin\Debug\net8.0-windows\tetris.runtimeconfig.json
+D:\visual studio\source\repos\tetris\tetris\bin\Debug\net8.0-windows\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\bin\Debug\net8.0-windows\tetris.pdb
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.Form1.resources
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.csproj.GenerateResource.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.GeneratedMSBuildEditorConfig.editorconfig
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.AssemblyInfoInputs.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.AssemblyInfo.cs
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.csproj.CoreCompileInputs.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\refint\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.pdb
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.genruntimeconfig.cache
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\ref\tetris.dll
+D:\visual studio\source\repos\tetris\tetris\obj\Debug\net8.0-windows\tetris.Properties.Resources.resources
+D:\tetris\tetris\bin\Debug\net8.0-windows\tetris.exe
+D:\tetris\tetris\bin\Debug\net8.0-windows\tetris.deps.json
+D:\tetris\tetris\bin\Debug\net8.0-windows\tetris.runtimeconfig.json
+D:\tetris\tetris\bin\Debug\net8.0-windows\tetris.dll
+D:\tetris\tetris\bin\Debug\net8.0-windows\tetris.pdb
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.Form1.resources
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.Properties.Resources.resources
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.csproj.GenerateResource.cache
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.GeneratedMSBuildEditorConfig.editorconfig
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.AssemblyInfoInputs.cache
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.AssemblyInfo.cs
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.csproj.CoreCompileInputs.cache
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.dll
+D:\tetris\tetris\obj\Debug\net8.0-windows\refint\tetris.dll
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.pdb
+D:\tetris\tetris\obj\Debug\net8.0-windows\tetris.genruntimeconfig.cache
+D:\tetris\tetris\obj\Debug\net8.0-windows\ref\tetris.dll
